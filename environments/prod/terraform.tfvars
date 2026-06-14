@@ -1,0 +1,9 @@
+aws_region           = "us-east-1"
+environment          = "prod"
+vpc_cidr             = "10.2.0.0/16"
+availability_zones   = ["us-east-1a", "us-east-1b", "us-east-1c"]
+public_subnet_cidrs  = ["10.2.1.0/24", "10.2.2.0/24", "10.2.3.0/24"]
+private_subnet_cidrs = ["10.2.10.0/24", "10.2.11.0/24", "10.2.12.0/24"]
+gpu_instance_types   = ["g5.12xlarge", "p4d.24xlarge"]
+model_name           = "meta-llama/Meta-Llama-3-70B-Instruct"
+huggingface_token    = "hf_placeholder_token_prod"

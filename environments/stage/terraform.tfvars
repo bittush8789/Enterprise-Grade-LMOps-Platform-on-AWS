@@ -1,0 +1,9 @@
+aws_region           = "us-east-1"
+environment          = "stage"
+vpc_cidr             = "10.1.0.0/16"
+availability_zones   = ["us-east-1a", "us-east-1b", "us-east-1c"]
+public_subnet_cidrs  = ["10.1.1.0/24", "10.1.2.0/24", "10.1.3.0/24"]
+private_subnet_cidrs = ["10.1.10.0/24", "10.1.11.0/24", "10.1.12.0/24"]
+gpu_instance_types   = ["g5.4xlarge"]
+model_name           = "meta-llama/Meta-Llama-3-8B-Instruct"
+huggingface_token    = "hf_placeholder_token_stage"
